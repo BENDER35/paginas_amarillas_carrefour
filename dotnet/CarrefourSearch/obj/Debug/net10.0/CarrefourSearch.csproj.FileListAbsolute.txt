@@ -1,0 +1,14 @@
+/home/bender/Descargas/paginas_amarillas_carrefour/dotnet/CarrefourSearch/obj/Debug/net10.0/CarrefourSearch.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/paginas_amarillas_carrefour/dotnet/CarrefourSearch/obj/Debug/net10.0/CarrefourSearch.AssemblyInfoInputs.cache
+/home/bender/Descargas/paginas_amarillas_carrefour/dotnet/CarrefourSearch/obj/Debug/net10.0/CarrefourSearch.AssemblyInfo.cs
+/home/bender/Descargas/paginas_amarillas_carrefour/dotnet/CarrefourSearch/obj/Debug/net10.0/CarrefourSearch.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/paginas_amarillas_carrefour/dotnet/CarrefourSearch/bin/Debug/net10.0/CarrefourSearch
+/home/bender/Descargas/paginas_amarillas_carrefour/dotnet/CarrefourSearch/bin/Debug/net10.0/CarrefourSearch.deps.json
+/home/bender/Descargas/paginas_amarillas_carrefour/dotnet/CarrefourSearch/bin/Debug/net10.0/CarrefourSearch.runtimeconfig.json
+/home/bender/Descargas/paginas_amarillas_carrefour/dotnet/CarrefourSearch/bin/Debug/net10.0/CarrefourSearch.dll
+/home/bender/Descargas/paginas_amarillas_carrefour/dotnet/CarrefourSearch/bin/Debug/net10.0/CarrefourSearch.pdb
+/home/bender/Descargas/paginas_amarillas_carrefour/dotnet/CarrefourSearch/obj/Debug/net10.0/CarrefourSearch.dll
+/home/bender/Descargas/paginas_amarillas_carrefour/dotnet/CarrefourSearch/obj/Debug/net10.0/refint/CarrefourSearch.dll
+/home/bender/Descargas/paginas_amarillas_carrefour/dotnet/CarrefourSearch/obj/Debug/net10.0/CarrefourSearch.pdb
+/home/bender/Descargas/paginas_amarillas_carrefour/dotnet/CarrefourSearch/obj/Debug/net10.0/CarrefourSearch.genruntimeconfig.cache
+/home/bender/Descargas/paginas_amarillas_carrefour/dotnet/CarrefourSearch/obj/Debug/net10.0/ref/CarrefourSearch.dll

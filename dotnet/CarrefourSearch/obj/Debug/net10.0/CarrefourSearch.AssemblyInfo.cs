@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CarrefourSearch")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+261fff5733f98a667b6cc0f57b0c92acdd910a8b")]
 [assembly: System.Reflection.AssemblyProductAttribute("CarrefourSearch")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CarrefourSearch")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
